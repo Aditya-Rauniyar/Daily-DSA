@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0200-number-of-islands) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0001-two-sum) |
 | [2747-count-zero-request-servers](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
