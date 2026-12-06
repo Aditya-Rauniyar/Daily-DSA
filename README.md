@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0130-surrounded-regions) |
+| [0169-majority-element](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0217-contains-duplicate) |
 | [2747-count-zero-request-servers](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0217-contains-duplicate) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -309,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0169-majority-element) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Tree
 |  |
@@ -343,4 +347,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
