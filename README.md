@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0542-01-matrix](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0542-01-matrix) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0062-unique-paths) |
+| [0268-missing-number](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1140-stone-game-ii](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/1140-stone-game-ii) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0268-missing-number) |
 | [2747-count-zero-request-servers](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0268-missing-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -271,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0268-missing-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -279,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
