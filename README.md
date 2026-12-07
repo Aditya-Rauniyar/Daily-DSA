@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0542-01-matrix](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0542-01-matrix) |
@@ -352,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/0283-move-zeroes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-Rauniyar/Daily-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Counting
 |  |
